@@ -3,27 +3,27 @@
 # How To Change Translations? 
 It is advised to update your files from time to time by repeating the process as they are not finished and I will probably be adding more stuff to it.
 
-### 1. Download ZIP
+## 1. Download ZIP
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786358670839988/1.png)
 
-### 2.Unpack it
+## 2.Unpack it
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786358427562044/2.png)
 
-### 3. Open the folder that was inside and **CTRL+A** and then **CTRL+C** to copy all the files that were inside
+## 3. Open the folder that was inside and **CTRL+A** and then **CTRL+C** to copy all the files that were inside
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786358125559929/3.png)
 
-### 4. Open Steam, **RMB** on SL, go to **Manage** and then **Browse local files**
+## 4. Open Steam, **RMB** on SL, go to **Manage** and then **Browse local files**
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786357886492672/4.png)
 
-### 5. Go to the **Translations** folder
+## 5. Go to the **Translations** folder
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786357655810099/5.png)
 
-### 6. Find folder containing translations in your language, for example **English (Default)**
+## 6. Find folder containing translations in your language, for example **English (Default)**
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786357395751023/6.png)
 _Note:_
 _Most of the my translation files are in English._
 
-### 7.Press **CTRL+V** and **replace all the files**
+## 7.Press **CTRL+V** and **replace all the files**
 ![](https://cdn.discordapp.com/attachments/811543383973560351/1153786357114753064/7.png)
 
 ## 8. You can close everything and you are ready to play SL with custom translation files
