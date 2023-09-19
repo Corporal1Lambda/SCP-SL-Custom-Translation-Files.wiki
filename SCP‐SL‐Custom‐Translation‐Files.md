@@ -39,4 +39,4 @@ _Remember that you can change those files however you like, Im not forcing you t
 ![](https://steamuserimages-a.akamaihd.net/ugc/2022727906784087732/7D2CFFB2609456C3541525A90F776EBC1083E734/)
 ![](https://steamuserimages-a.akamaihd.net/ugc/2022727906784086419/F8B62EB98093B477FF93F4ED7BBE3F9CEDDED1CB/)
 ![](https://steamuserimages-a.akamaihd.net/ugc/2022727906784086106/D739DDBA9E7C63FC4D89C3B5B82F7FF07A2E3768/)
-https://steamuserimages-a.akamaihd.net/ugc/2022727906784085288/AB2BC51FE9E6AA16C08756AA78B18633B127D5D5/
+![](https://steamuserimages-a.akamaihd.net/ugc/2022727906784085288/AB2BC51FE9E6AA16C08756AA78B18633B127D5D5/)
