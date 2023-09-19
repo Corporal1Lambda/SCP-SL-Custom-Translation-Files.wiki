@@ -1,5 +1,7 @@
 [Steam Page of this ](https://steamcommunity.com/sharedfiles/filedetails/?id=2989239726)
 
+[Entire SL Operational Guide as a Steam Guide lol](https://steamcommunity.com/sharedfiles/filedetails/?id=3027039146)
+
 # How To Change Translations? 
 It is advised to update your files from time to time by repeating the process as they are not finished and I will probably be adding more stuff to it.
 
